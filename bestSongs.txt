@@ -1,2 +1,3 @@
-Rick Astley
-
+<<<<<<< HEAD
+Smash mouth- All star
+>>>>>>> staging
